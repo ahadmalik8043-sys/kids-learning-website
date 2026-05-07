@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BrightMinds Student Dashboard – Track your progress, lessons, and achievements." />
+  <title>Dashboard – BrightMinds</title>
+
+  <link rel="stylesheet" href="../cssFile/globalStyles.css" />
+  <link rel="stylesheet" href="../cssFile/dashboard.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="../index.html">🌟 BrightMinds</a>
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+    <ul id="nav-menu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="services.html">Courses</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="login.html"><button>Login</button></a></li>
+      <li><button id="theme-toggle" class="tiny-button border-button">🌙</button></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+
+    <!-- WELCOME -->
+    <div class="welcome-banner">
+      <div>
+        <h1>Welcome back, Alex! 👋</h1>
+        <p>You're on a 🔥 7-day streak! Keep it up, Champion!</p>
+      </div>
+
+      <div class="welcome-buttons">
+        <a href="services.html" class="link-button primary">Browse Lessons</a>
+        <a href="#activity-table" class="link-button outline">My Activity</a>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <h2 class="section-title">My Progress 📊</h2>
+
+    <div class="card-container stats">
+      <div class="stat-card primary">
+        <span>📚</span>
+        <h3>42</h3>
+        <p>Lessons Completed</p>
+      </div>
+
+      <div class="stat-card orange">
+        <span>⭐</span>
+        <h3>380</h3>
+        <p>Stars Earned</p>
+      </div>
+
+      <div class="stat-card secondary">
+        <span>🔥</span>
+        <h3>7</h3>
+        <p>Day Streak</p>
+      </div>
+
+      <div class="stat-card accent">
+        <span>🏆</span>
+        <h3>5</h3>
+        <p>Badges Earned</p>
+      </div>
+
+      <div class="stat-card green">
+        <span>✅</span>
+        <h3>88%</h3>
+        <p>Quiz Accuracy</p>
+      </div>
+    </div>
+
+    <!-- TABLE -->
+    <h2 id="activity-table" class="section-title">Recent Activity 📋</h2>
+
+    <div class="table-container">
+      <table class="activity-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Lesson</th>
+            <th>Subject</th>
+            <th>Date</th>
+            <th>Score</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+      </table>
+    </div>
+
+    <!-- RECOMMENDED -->
+    <h2 class="section-title">Recommended for You 💡</h2>
+
+    <div class="card-container">
+      <div class="card primary-border">
+        <span class="card-icon">➕</span>
+        <h3>Fractions Made Easy</h3>
+        <p>Master halves, quarters, and thirds with fun pizza examples!</p>
+        <p class="meta">Mathematics · 20 min · ⭐ 30 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+
+      <div class="card secondary-border">
+        <span class="card-icon">🔬</span>
+        <h3>States of Matter</h3>
+        <p>Explore solids, liquids, and gases through cool experiments!</p>
+        <p class="meta">Science · 25 min · ⭐ 35 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+
+      <div class="card third-border">
+        <span class="card-icon">📖</span>
+        <h3>Story Writing</h3>
+        <p>Learn to write amazing stories with characters and plot twists!</p>
+        <p class="meta">English · 30 min · ⭐ 40 stars</p>
+        <a href="services.html">Start Lesson →</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h1>🌟 BrightMinds</h1>
+        <p>Making learning joyful for every child, everywhere.</p>
+      </div>
+
+      <div>
+        <h2>Quick Links</h2>
+        <a href="../index.html">Home</a>
+        <a href="services.html">Courses</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 BrightMinds. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>
